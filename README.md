@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/icon.svg" width="128" alt="Keep Awake icon: a steaming mug with open eyes">
+</p>
+
 # Keep Awake
 
 Keep Awake is a small macOS menu bar app with a command line tool, `keepawake`. It stops your Mac from going to sleep
@@ -43,11 +47,17 @@ the script again.
 
 ## Use the menu bar icon
 
-- **Left click** turns Keep Awake on or off. A moon means off, and a filled cup means on.
+| Icon | State | Meaning |
+|---|---|---|
+| <img src="docs/images/menubar-active.png" width="32" alt="Filled cup icon in the menu bar"> | Active (on) | The display stays on and the Mac does not go to sleep on its own. Closing the laptop lid still puts it to sleep. |
+| <img src="docs/images/menubar-inactive.png" width="32" alt="Moon icon in the menu bar"> | Inactive (off) | Keep Awake does nothing. The Mac follows its normal sleep and display settings. |
+
+- **Left click** turns Keep Awake on or off.
 - **Right click** opens a menu with the current state, "Keep awake for" (30 minutes, 1, 2 or 4 hours),
   "Launch at login" (off by default) and Quit.
 
 macOS does not let an app choose the position of its icon. To move it, hold Command and drag it.
+If the menu bar is full, macOS may hide the icon behind a `«` button.
 
 ## Use the command
 
@@ -147,4 +157,5 @@ This quits the app and removes it, its login item, the `keepawake` link and the 
 | `Sources/keepawake` | The command line tool |
 | `Sources/KeepAwakeCore` | Shared code: durations, arguments, protocol and socket |
 | `Tests/KeepAwakeCoreTests` | Unit tests |
+| `docs/images` | Images for this README |
 | `scripts` | Install, uninstall and test scripts, and the app's `Info.plist` |
